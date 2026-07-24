@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: #04070b;
+  transition: background 350ms ease;
+}
+
+#root {
+  min-height: 100vh;
+  transition: background 350ms ease;
+}

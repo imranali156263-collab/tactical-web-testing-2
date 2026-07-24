@@ -1,0 +1,238 @@
+.dossier-shell {
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #070908, #111411);
+  color: #1a221a;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.dossier-container {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dossier-tabs {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 2px solid rgba(255, 242, 0, 0.2);
+  padding-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.dossier-tab-btn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #8b9982;
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  transition: all 180ms ease;
+}
+
+.dossier-tab-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+
+.dossier-tab-btn.active {
+  background: #fff200;
+  color: #0c100a;
+  border-color: #fff200;
+  box-shadow: 0 0 10px rgba(255, 242, 0, 0.2);
+}
+
+.dossier-paper {
+  background: #fdfcf7;
+  border: 1px solid #e3dec9;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), inset 0 0 40px rgba(139, 125, 80, 0.05);
+  border-radius: 4px;
+  padding: 3.5rem 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.paper-stamp {
+  position: absolute;
+  top: 2rem;
+  right: -2rem;
+  transform: rotate(35deg);
+  border: 4px double #d13030;
+  color: #d13030;
+  font-size: 1.4rem;
+  font-weight: 900;
+  padding: 0.3rem 3rem;
+  letter-spacing: 0.3em;
+  opacity: 0.22;
+  user-select: none;
+  font-family: monospace;
+}
+
+.dossier-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.dossier-header-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #7d6b42;
+  letter-spacing: 0.22em;
+  margin-bottom: 0.75rem;
+  font-family: monospace;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  padding-bottom: 0.4rem;
+}
+
+.dossier-section h1 {
+  margin: 0 0 1.25rem;
+  font-size: 1.7rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  color: #1a221a;
+  line-height: 1.2;
+}
+
+.dossier-kicker-text {
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #4a5446;
+  border-left: 4px solid #7d6b42;
+  padding-left: 1.2rem;
+  margin: 0 0 2.2rem;
+}
+
+.dossier-content-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dossier-content-body h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #5c4e2e;
+}
+
+.dossier-content-body p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #2b332b;
+  font-weight: 500;
+}
+
+.compliance-warning-box {
+  background: #fdf2f2;
+  border: 1px solid #f5c2c2;
+  border-radius: 6px;
+  color: #9b2c2c;
+  padding: 1.1rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.compliance-warning-box strong {
+  color: #7b1b1b;
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 800;
+}
+
+.dossier-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.dossier-table th {
+  background: #f2efe4;
+  color: #4a5446;
+  font-weight: 800;
+  padding: 0.75rem;
+  border: 1px solid #dcd7be;
+}
+
+.dossier-table td {
+  padding: 0.75rem;
+  border: 1px solid #dcd7be;
+  font-weight: 600;
+  color: #2c332c;
+}
+
+.table-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.table-badge.active {
+  background: #e2f5e8;
+  color: #1e7039;
+  border: 1px solid #bce6c9;
+}
+
+.tactical-signature {
+  margin-top: 3.5rem;
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 250px;
+}
+
+.sig-line {
+  width: 100%;
+  height: 1px;
+  background: #1a221a;
+  margin-bottom: 0.6rem;
+}
+
+.tactical-signature p {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #5c6658;
+}
+
+.animate-fade {
+  animation: fadeIn 300ms ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .dossier-paper {
+    padding: 2rem 1.5rem;
+  }
+  .dossier-section h1 {
+    font-size: 1.4rem;
+  }
+  .dossier-kicker-text {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .dossier-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
